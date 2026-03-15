@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Spark
+spark-warehouse/
+
+# Data outputs
+data/bronze/*
+data/silver/*
+data/gold/*
