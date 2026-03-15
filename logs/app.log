@@ -1,0 +1,438 @@
+2026-03-13 19:45:23,928 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 19:50:29,578 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 19:50:45,469 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-13 19:50:47,212 - BRONZE_EVENTS - ERROR - Error during Events ingestion: An error occurred while calling o51.save.
+: org.apache.spark.SparkClassNotFoundException: [DATA_SOURCE_NOT_FOUND] Failed to find the data source: delta. Make sure the provider name is correct and the package is properly registered and compatible with your Spark version. SQLSTATE: 42K02
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.dataSourceNotFoundError(QueryExecutionErrors.scala:764)
+	at org.apache.spark.sql.execution.datasources.DataSource$.lookupDataSource(DataSource.scala:686)
+	at org.apache.spark.sql.execution.datasources.DataSource$.lookupDataSourceV2(DataSource.scala:745)
+	at org.apache.spark.sql.classic.DataFrameWriter.lookupV2Provider(DataFrameWriter.scala:596)
+	at org.apache.spark.sql.classic.DataFrameWriter.saveCommand(DataFrameWriter.scala:141)
+	at org.apache.spark.sql.classic.DataFrameWriter.save(DataFrameWriter.scala:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.ClassNotFoundException: delta.DefaultSource
+	at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:592)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$lookupDataSource$6(DataSource.scala:670)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$lookupDataSource$5(DataSource.scala:670)
+	at scala.util.Failure.orElse(Try.scala:230)
+	at org.apache.spark.sql.execution.datasources.DataSource$.lookupDataSource(DataSource.scala:670)
+	... 16 more
+
+2026-03-13 19:50:47,336 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 19:51:42,504 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 19:51:47,241 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-13 19:51:48,664 - BRONZE_EVENTS - ERROR - Error during Events ingestion: An error occurred while calling o51.save.
+: org.apache.spark.SparkClassNotFoundException: [DATA_SOURCE_NOT_FOUND] Failed to find the data source: delta. Make sure the provider name is correct and the package is properly registered and compatible with your Spark version. SQLSTATE: 42K02
+	at org.apache.spark.sql.errors.QueryExecutionErrors$.dataSourceNotFoundError(QueryExecutionErrors.scala:764)
+	at org.apache.spark.sql.execution.datasources.DataSource$.lookupDataSource(DataSource.scala:686)
+	at org.apache.spark.sql.execution.datasources.DataSource$.lookupDataSourceV2(DataSource.scala:745)
+	at org.apache.spark.sql.classic.DataFrameWriter.lookupV2Provider(DataFrameWriter.scala:596)
+	at org.apache.spark.sql.classic.DataFrameWriter.saveCommand(DataFrameWriter.scala:141)
+	at org.apache.spark.sql.classic.DataFrameWriter.save(DataFrameWriter.scala:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Caused by: java.lang.ClassNotFoundException: delta.DefaultSource
+	at java.base/java.net.URLClassLoader.findClass(URLClassLoader.java:445)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:592)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:525)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$lookupDataSource$6(DataSource.scala:670)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.sql.execution.datasources.DataSource$.$anonfun$lookupDataSource$5(DataSource.scala:670)
+	at scala.util.Failure.orElse(Try.scala:230)
+	at org.apache.spark.sql.execution.datasources.DataSource$.lookupDataSource(DataSource.scala:670)
+	... 16 more
+
+2026-03-13 19:51:49,115 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 19:57:16,805 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 19:57:34,050 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-13 19:57:35,046 - BRONZE_EVENTS - ERROR - Error during Events ingestion: An error occurred while calling o56.save.
+: com.google.common.util.concurrent.ExecutionError: java.lang.NoSuchMethodError: 'void org.apache.spark.internal.LogKey.$init$(org.apache.spark.internal.LogKey)'
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2072)
+	at com.google.common.cache.LocalCache.get(LocalCache.java:3986)
+	at com.google.common.cache.LocalCache$LocalManualCache.get(LocalCache.java:4855)
+	at org.apache.spark.sql.delta.DeltaLog$.getDeltaLogFromCache$1(DeltaLog.scala:995)
+	at org.apache.spark.sql.delta.DeltaLog$.initializeDeltaLog$1(DeltaLog.scala:1006)
+	at org.apache.spark.sql.delta.DeltaLog$.apply(DeltaLog.scala:1017)
+	at org.apache.spark.sql.delta.DeltaLog$.forTable(DeltaLog.scala:801)
+	at org.apache.spark.sql.delta.sources.DeltaDataSource.createRelation(DeltaDataSource.scala:197)
+	at org.apache.spark.sql.execution.datasources.SaveIntoDataSourceCommand.run(SaveIntoDataSourceCommand.scala:55)
+	at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult$lzycompute(commands.scala:79)
+	at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult(commands.scala:77)
+	at org.apache.spark.sql.execution.command.ExecutedCommandExec.executeCollect(commands.scala:88)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$eagerlyExecuteCommands$2(QueryExecution.scala:185)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$8(SQLExecution.scala:176)
+	at org.apache.spark.sql.execution.SQLExecution$.withSessionTagsApplied(SQLExecution.scala:284)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$7(SQLExecution.scala:138)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:112)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:106)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:111)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$6(SQLExecution.scala:138)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:307)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$1(SQLExecution.scala:137)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId0(SQLExecution.scala:91)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:249)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$eagerlyExecuteCommands$1(QueryExecution.scala:185)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:717)
+	at org.apache.spark.sql.execution.QueryExecution.org$apache$spark$sql$execution$QueryExecution$$eagerlyExecute$1(QueryExecution.scala:184)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$3.applyOrElse(QueryExecution.scala:201)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$3.applyOrElse(QueryExecution.scala:194)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:491)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:491)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:360)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:356)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:467)
+	at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:194)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyCommandExecuted$1(QueryExecution.scala:155)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1392)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1453)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:58)
+	at org.apache.spark.sql.execution.QueryExecution.commandExecuted(QueryExecution.scala:160)
+	at org.apache.spark.sql.execution.QueryExecution.assertCommandExecuted(QueryExecution.scala:239)
+	at org.apache.spark.sql.classic.DataFrameWriter.runCommand(DataFrameWriter.scala:592)
+	at org.apache.spark.sql.classic.DataFrameWriter.save(DataFrameWriter.scala:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	Suppressed: org.apache.spark.util.Utils$OriginalTryStackTraceException: Full stacktrace of original doTryWithCallerStacktrace caller
+		at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2072)
+		at com.google.common.cache.LocalCache.get(LocalCache.java:3986)
+		at com.google.common.cache.LocalCache$LocalManualCache.get(LocalCache.java:4855)
+		at org.apache.spark.sql.delta.DeltaLog$.getDeltaLogFromCache$1(DeltaLog.scala:995)
+		at org.apache.spark.sql.delta.DeltaLog$.initializeDeltaLog$1(DeltaLog.scala:1006)
+		at org.apache.spark.sql.delta.DeltaLog$.apply(DeltaLog.scala:1017)
+		at org.apache.spark.sql.delta.DeltaLog$.forTable(DeltaLog.scala:801)
+		at org.apache.spark.sql.delta.sources.DeltaDataSource.createRelation(DeltaDataSource.scala:197)
+		at org.apache.spark.sql.execution.datasources.SaveIntoDataSourceCommand.run(SaveIntoDataSourceCommand.scala:55)
+		at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult$lzycompute(commands.scala:79)
+		at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult(commands.scala:77)
+		at org.apache.spark.sql.execution.command.ExecutedCommandExec.executeCollect(commands.scala:88)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$eagerlyExecuteCommands$2(QueryExecution.scala:185)
+		at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$8(SQLExecution.scala:176)
+		at org.apache.spark.sql.execution.SQLExecution$.withSessionTagsApplied(SQLExecution.scala:284)
+		at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$7(SQLExecution.scala:138)
+		at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+		at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:112)
+		at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:106)
+		at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:111)
+		at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$6(SQLExecution.scala:138)
+		at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:307)
+		at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$1(SQLExecution.scala:137)
+		at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+		at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId0(SQLExecution.scala:91)
+		at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:249)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$eagerlyExecuteCommands$1(QueryExecution.scala:185)
+		at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:717)
+		at org.apache.spark.sql.execution.QueryExecution.org$apache$spark$sql$execution$QueryExecution$$eagerlyExecute$1(QueryExecution.scala:184)
+		at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$3.applyOrElse(QueryExecution.scala:201)
+		at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$3.applyOrElse(QueryExecution.scala:194)
+		at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:491)
+		at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+		at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:491)
+		at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:37)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:360)
+		at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:356)
+		at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+		at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+		at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:467)
+		at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:194)
+		at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyCommandExecuted$1(QueryExecution.scala:155)
+		at scala.util.Try$.apply(Try.scala:217)
+		at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1392)
+		at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+		at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+		... 17 more
+Caused by: java.lang.NoSuchMethodError: 'void org.apache.spark.internal.LogKey.$init$(org.apache.spark.internal.LogKey)'
+	at org.apache.spark.sql.delta.logging.DeltaLogKeysBase$SYSTEM_CLASS_NAME$.<init>(DeltaLogKeys.scala:125)
+	at org.apache.spark.sql.delta.logging.DeltaLogKeys$.SYSTEM_CLASS_NAME$lzycompute$1(DeltaLogKeys.scala:142)
+	at org.apache.spark.sql.delta.logging.DeltaLogKeys$.SYSTEM_CLASS_NAME(DeltaLogKeys.scala:142)
+	at org.apache.spark.sql.delta.storage.DelegatingLogStore.$anonfun$schemeBasedLogStore$4(DelegatingLogStore.scala:77)
+	at org.apache.spark.internal.LogEntry.cachedMessageWithContext$lzycompute(Logging.scala:93)
+	at org.apache.spark.internal.LogEntry.cachedMessageWithContext(Logging.scala:93)
+	at org.apache.spark.internal.LogEntry.context(Logging.scala:97)
+	at org.apache.spark.internal.Logging.logInfo(Logging.scala:186)
+	at org.apache.spark.internal.Logging.logInfo$(Logging.scala:184)
+	at org.apache.spark.sql.delta.storage.DelegatingLogStore.logInfo(DelegatingLogStore.scala:37)
+	at org.apache.spark.sql.delta.storage.DelegatingLogStore.schemeBasedLogStore(DelegatingLogStore.scala:77)
+	at org.apache.spark.sql.delta.storage.DelegatingLogStore.getDelegate(DelegatingLogStore.scala:88)
+	at org.apache.spark.sql.delta.storage.DelegatingLogStore.read(DelegatingLogStore.scala:99)
+	at org.apache.spark.sql.delta.Checkpoints.unsafeLoadMetadataFromFile(Checkpoints.scala:388)
+	at org.apache.spark.sql.delta.Checkpoints.unsafeLoadMetadataFromFile$(Checkpoints.scala:387)
+	at org.apache.spark.sql.delta.DeltaLog.unsafeLoadMetadataFromFile(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.Checkpoints.$anonfun$loadMetadataFromFile$1(Checkpoints.scala:397)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordFrameProfile(DeltaLogging.scala:171)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordFrameProfile$(DeltaLogging.scala:169)
+	at org.apache.spark.sql.delta.DeltaLog.recordFrameProfile(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.$anonfun$recordDeltaOperationInternal$1(DeltaLogging.scala:139)
+	at com.databricks.spark.util.DatabricksLogging.recordOperation(DatabricksLogging.scala:128)
+	at com.databricks.spark.util.DatabricksLogging.recordOperation$(DatabricksLogging.scala:117)
+	at org.apache.spark.sql.delta.DeltaLog.recordOperation(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordDeltaOperationInternal(DeltaLogging.scala:138)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordDeltaOperation(DeltaLogging.scala:128)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordDeltaOperation$(DeltaLogging.scala:118)
+	at org.apache.spark.sql.delta.DeltaLog.recordDeltaOperation(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.Checkpoints.loadMetadataFromFile(Checkpoints.scala:396)
+	at org.apache.spark.sql.delta.Checkpoints.loadMetadataFromFile$(Checkpoints.scala:394)
+	at org.apache.spark.sql.delta.DeltaLog.loadMetadataFromFile(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.Checkpoints.readLastCheckpointFile(Checkpoints.scala:379)
+	at org.apache.spark.sql.delta.Checkpoints.readLastCheckpointFile$(Checkpoints.scala:378)
+	at org.apache.spark.sql.delta.DeltaLog.readLastCheckpointFile(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.SnapshotManagement.$anonfun$createSnapshotAtInit$2(SnapshotManagement.scala:691)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordFrameProfile(DeltaLogging.scala:171)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordFrameProfile$(DeltaLogging.scala:169)
+	at org.apache.spark.sql.delta.DeltaLog.recordFrameProfile(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.SnapshotManagement.$anonfun$createSnapshotAtInit$1(SnapshotManagement.scala:689)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.sql.delta.SnapshotManagement.withSnapshotLockInterruptibly(SnapshotManagement.scala:87)
+	at org.apache.spark.sql.delta.SnapshotManagement.withSnapshotLockInterruptibly$(SnapshotManagement.scala:84)
+	at org.apache.spark.sql.delta.DeltaLog.withSnapshotLockInterruptibly(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.SnapshotManagement.createSnapshotAtInit(SnapshotManagement.scala:689)
+	at org.apache.spark.sql.delta.SnapshotManagement.createSnapshotAtInit$(SnapshotManagement.scala:687)
+	at org.apache.spark.sql.delta.DeltaLog.createSnapshotAtInit(DeltaLog.scala:79)
+	at org.apache.spark.sql.delta.DeltaLog.<init>(DeltaLog.scala:135)
+	at org.apache.spark.sql.delta.DeltaLog$.$anonfun$apply$4(DeltaLog.scala:979)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:416)
+	at org.apache.spark.sql.delta.DeltaLog$.$anonfun$apply$3(DeltaLog.scala:973)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordFrameProfile(DeltaLogging.scala:171)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordFrameProfile$(DeltaLogging.scala:169)
+	at org.apache.spark.sql.delta.DeltaLog$.recordFrameProfile(DeltaLog.scala:693)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.$anonfun$recordDeltaOperationInternal$1(DeltaLogging.scala:139)
+	at com.databricks.spark.util.DatabricksLogging.recordOperation(DatabricksLogging.scala:128)
+	at com.databricks.spark.util.DatabricksLogging.recordOperation$(DatabricksLogging.scala:117)
+	at org.apache.spark.sql.delta.DeltaLog$.recordOperation(DeltaLog.scala:693)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordDeltaOperationInternal(DeltaLogging.scala:138)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordDeltaOperation(DeltaLogging.scala:128)
+	at org.apache.spark.sql.delta.metering.DeltaLogging.recordDeltaOperation$(DeltaLogging.scala:118)
+	at org.apache.spark.sql.delta.DeltaLog$.recordDeltaOperation(DeltaLog.scala:693)
+	at org.apache.spark.sql.delta.DeltaLog$.createDeltaLog$1(DeltaLog.scala:972)
+	at org.apache.spark.sql.delta.DeltaLog$.$anonfun$apply$5(DeltaLog.scala:996)
+	at com.google.common.cache.LocalCache$LocalManualCache$1.load(LocalCache.java:4860)
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3551)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2302)
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2177)
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2068)
+	at com.google.common.cache.LocalCache.get(LocalCache.java:3986)
+	at com.google.common.cache.LocalCache$LocalManualCache.get(LocalCache.java:4855)
+	at org.apache.spark.sql.delta.DeltaLog$.getDeltaLogFromCache$1(DeltaLog.scala:995)
+	at org.apache.spark.sql.delta.DeltaLog$.initializeDeltaLog$1(DeltaLog.scala:1006)
+	at org.apache.spark.sql.delta.DeltaLog$.apply(DeltaLog.scala:1017)
+	at org.apache.spark.sql.delta.DeltaLog$.forTable(DeltaLog.scala:801)
+	at org.apache.spark.sql.delta.sources.DeltaDataSource.createRelation(DeltaDataSource.scala:197)
+	at org.apache.spark.sql.execution.datasources.SaveIntoDataSourceCommand.run(SaveIntoDataSourceCommand.scala:55)
+	at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult$lzycompute(commands.scala:79)
+	at org.apache.spark.sql.execution.command.ExecutedCommandExec.sideEffectResult(commands.scala:77)
+	at org.apache.spark.sql.execution.command.ExecutedCommandExec.executeCollect(commands.scala:88)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$eagerlyExecuteCommands$2(QueryExecution.scala:185)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$8(SQLExecution.scala:176)
+	at org.apache.spark.sql.execution.SQLExecution$.withSessionTagsApplied(SQLExecution.scala:284)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$7(SQLExecution.scala:138)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:112)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:106)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:111)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$6(SQLExecution.scala:138)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:307)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$1(SQLExecution.scala:137)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId0(SQLExecution.scala:91)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:249)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$eagerlyExecuteCommands$1(QueryExecution.scala:185)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:717)
+	at org.apache.spark.sql.execution.QueryExecution.org$apache$spark$sql$execution$QueryExecution$$eagerlyExecute$1(QueryExecution.scala:184)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$3.applyOrElse(QueryExecution.scala:201)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$3.applyOrElse(QueryExecution.scala:194)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:491)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:491)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:360)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:356)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:467)
+	at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:194)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyCommandExecuted$1(QueryExecution.scala:155)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1392)
+	at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+	at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+	... 17 more
+
+2026-03-13 19:57:35,330 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:00:56,358 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:01:13,993 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-13 20:01:17,949 - BRONZE_EVENTS - INFO - Successfully wrote events to /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/events
+2026-03-13 20:01:18,272 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:01:47,463 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:01:47,633 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:01:47,784 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:03:29,648 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:03:29,851 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:03:30,004 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:03:30,158 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:04:30,896 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:04:31,058 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:04:31,214 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:04:31,366 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:05:52,166 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:05:52,320 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:05:52,463 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:05:52,610 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:27:34,833 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:27:35,057 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:27:35,217 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:27:35,361 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:29:36,193 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:32:55,516 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:33:02,995 - SILVER_USERS - INFO - Starting Silver Users transformation (Deduplication & Upsert)
+2026-03-13 20:33:03,605 - SILVER_USERS - ERROR - Silver Users Transformation failed: [DELTA_TABLE_NOT_FOUND] Delta table `/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/users` doesn't exist.
+2026-03-13 20:33:03,898 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:33:45,733 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:33:51,241 - BRONZE_USERS - INFO - Starting Bronze Users ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/users
+2026-03-13 20:33:51,836 - BRONZE_USERS - ERROR - Critical error in Users ingestion: [PATH_NOT_FOUND] Path does not exist: file:/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/users. SQLSTATE: 42K03
+2026-03-13 20:33:51,966 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:34:26,353 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:34:30,892 - SILVER_USERS - INFO - Starting Silver Users transformation (Deduplication & Upsert)
+2026-03-13 20:34:31,521 - SILVER_USERS - ERROR - Silver Users Transformation failed: [DELTA_TABLE_NOT_FOUND] Delta table `/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/users` doesn't exist.
+2026-03-13 20:34:31,783 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:35:03,571 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:35:08,698 - BRONZE_USERS - INFO - Starting Bronze Users ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/users
+2026-03-13 20:35:09,152 - BRONZE_USERS - ERROR - Critical error in Users ingestion: [PATH_NOT_FOUND] Path does not exist: file:/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/users. SQLSTATE: 42K03
+2026-03-13 20:35:09,594 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:35:10,000 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:35:14,344 - BRONZE_ORDERS - INFO - Spark session initialized for Orders Ingestion.
+2026-03-13 20:35:14,345 - BRONZE_ORDERS - INFO - Reading raw CSV data from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders
+2026-03-13 20:35:14,901 - BRONZE_ORDERS - ERROR - Infection failed for Orders: [PATH_NOT_FOUND] Path does not exist: file:/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders. SQLSTATE: 42K03
+2026-03-13 20:35:15,024 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:35:15,373 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:35:19,266 - BRONZE_PRODUCTS - INFO - Starting Bronze Products ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/products
+2026-03-13 20:35:19,677 - BRONZE_PRODUCTS - ERROR - Critical error in Products ingestion: [PATH_NOT_FOUND] Path does not exist: file:/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/products. SQLSTATE: 42K03
+2026-03-13 20:35:19,754 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:44:23,853 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:44:28,758 - SILVER_USERS - INFO - Starting Silver Users transformation (Deduplication & Upsert)
+2026-03-13 20:44:29,457 - SILVER_USERS - ERROR - Silver Users Transformation failed: [DELTA_TABLE_NOT_FOUND] Delta table `/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/users` doesn't exist.
+2026-03-13 20:44:29,875 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:47:52,194 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:47:57,574 - BRONZE_ORDERS - INFO - Spark session initialized for Orders Ingestion.
+2026-03-13 20:47:57,575 - BRONZE_ORDERS - INFO - Reading raw CSV data from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders
+2026-03-13 20:47:58,080 - BRONZE_ORDERS - ERROR - Infection failed for Orders: [PATH_NOT_FOUND] Path does not exist: file:/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders. SQLSTATE: 42K03
+2026-03-13 20:47:58,446 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 20:56:12,121 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 20:56:18,715 - BRONZE_ORDERS - INFO - Spark session initialized for Orders Ingestion.
+2026-03-13 20:56:18,716 - BRONZE_ORDERS - INFO - Reading raw CSV data from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders
+2026-03-13 20:56:19,270 - BRONZE_ORDERS - INFO - Writing data to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/orders
+2026-03-13 20:56:23,746 - BRONZE_ORDERS - INFO - Bronze Orders Ingestion job finished successfully.
+2026-03-13 20:56:24,190 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:00:17,477 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:00:23,248 - BRONZE_ORDERS - INFO - Spark session initialized for Orders Ingestion.
+2026-03-13 21:00:23,248 - BRONZE_ORDERS - INFO - Reading raw CSV data from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders
+2026-03-13 21:00:23,819 - BRONZE_ORDERS - INFO - Writing data to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/orders
+2026-03-13 21:00:28,531 - BRONZE_ORDERS - INFO - Bronze Orders Ingestion job finished successfully.
+2026-03-13 21:00:28,684 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:01:18,566 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:01:22,927 - BRONZE_USERS - INFO - Starting Bronze Users ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/users
+2026-03-13 21:01:23,515 - BRONZE_USERS - INFO - Saving Users to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/users
+2026-03-13 21:01:29,164 - BRONZE_USERS - INFO - Bronze Users Ingestion job completed successfully.
+2026-03-13 21:01:29,328 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:01:29,877 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:01:34,201 - BRONZE_PRODUCTS - INFO - Starting Bronze Products ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/products
+2026-03-13 21:01:34,762 - BRONZE_PRODUCTS - INFO - Saving Products to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/products
+2026-03-13 21:01:39,252 - BRONZE_PRODUCTS - INFO - Bronze Products Ingestion job completed successfully.
+2026-03-13 21:01:39,635 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:02:00,708 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:02:04,972 - SILVER_USERS - INFO - Starting Silver Users transformation (Deduplication & Upsert)
+2026-03-13 21:02:08,207 - SILVER_USERS - INFO - Initializing Silver Users Delta table.
+2026-03-13 21:02:13,871 - SILVER_USERS - INFO - Silver Users layer successfully updated.
+2026-03-13 21:02:14,382 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:02:14,742 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:02:19,044 - SILVER_PRODUCTS - INFO -  Reading Bronze Products from /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/products
+2026-03-13 21:02:25,023 - SILVER_PRODUCTS - INFO - Initializing Silver Products Delta Table
+2026-03-13 21:02:26,967 - SILVER_PRODUCTS - INFO - Silver Products transformation completed successfully
+2026-03-13 21:02:27,501 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:02:27,896 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:02:31,688 - SILVER_ORDERS - INFO - Loading tables for the Silver Orders transformation
+2026-03-13 21:02:32,890 - SILVER_ORDERS - ERROR - Error in Silver Orders transformation: [UNRESOLVED_USING_COLUMN_FOR_JOIN] USING column `product_id` cannot be resolved on the left side of the join. The left-side columns: [`country`, `created_at`, `created_at`, `currency`, `email`, `ingested_at`, `ingested_at`, `is_active`, `order_id`, `order_timestamp`, `signup_timestamp`, `status`, `total_amount`, `user_id`]. SQLSTATE: 42703
+2026-03-13 21:02:33,177 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:02:33,442 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:02:36,804 - SILVER_EVENTS - INFO -  Reading Bronze Events from /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/events
+2026-03-13 21:02:37,878 - SILVER_EVENTS - INFO - Initializing Silver Events Delta Table (Partitioned by Date)
+2026-03-13 21:02:42,201 - SILVER_EVENTS - INFO - Silver Events transformation completed successfully
+2026-03-13 21:02:42,333 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:04:03,106 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:04:07,631 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-13 21:04:10,011 - BRONZE_EVENTS - INFO - Successfully wrote events to /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/events
+2026-03-13 21:04:10,592 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:04:10,904 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:04:14,501 - BRONZE_ORDERS - INFO - Spark session initialized for Orders Ingestion.
+2026-03-13 21:04:14,502 - BRONZE_ORDERS - INFO - Reading raw CSV data from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders
+2026-03-13 21:04:15,039 - BRONZE_ORDERS - INFO - Writing data to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/orders
+2026-03-13 21:04:20,080 - BRONZE_ORDERS - INFO - Bronze Orders Ingestion job finished successfully.
+2026-03-13 21:04:20,505 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:04:20,810 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:04:24,423 - BRONZE_USERS - INFO - Starting Bronze Users ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/users
+2026-03-13 21:04:24,957 - BRONZE_USERS - INFO - Saving Users to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/users
+2026-03-13 21:04:29,739 - BRONZE_USERS - INFO - Bronze Users Ingestion job completed successfully.
+2026-03-13 21:04:29,934 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-13 21:04:30,293 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-13 21:04:34,459 - BRONZE_PRODUCTS - INFO - Starting Bronze Products ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/products
+2026-03-13 21:04:35,026 - BRONZE_PRODUCTS - INFO - Saving Products to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/products
+2026-03-13 21:04:39,876 - BRONZE_PRODUCTS - INFO - Bronze Products Ingestion job completed successfully.
+2026-03-13 21:04:40,378 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-14 13:12:11,500 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-14 13:12:16,357 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-14 13:12:22,330 - BRONZE_EVENTS - INFO - Successfully wrote events to /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/events
+2026-03-14 13:12:22,687 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-14 13:22:13,048 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-14 13:22:17,783 - BRONZE_EVENTS - INFO - Starting Bronze Events ingestion from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/events
+2026-03-14 13:22:25,526 - BRONZE_EVENTS - INFO - Successfully wrote events to /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/events
+2026-03-14 13:22:26,064 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-14 13:26:38,642 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-14 13:26:42,935 - BRONZE_ORDERS - INFO - Spark session initialized for Orders Ingestion.
+2026-03-14 13:26:42,935 - BRONZE_ORDERS - INFO - Reading raw CSV data from: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/raw/orders
+2026-03-14 13:26:43,603 - BRONZE_ORDERS - INFO - Writing data to Bronze Delta table at: /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/bronze/orders
+2026-03-14 13:26:49,247 - BRONZE_ORDERS - INFO - Bronze Orders Ingestion job finished successfully.
+2026-03-14 13:26:49,840 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-14 14:32:12,665 - app - INFO - Config loaded | ENV=dev | PROJECT_ROOT=/Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse
+2026-03-14 14:32:17,513 - GOLD_PRODUCT_FUNNEL - INFO - Starting Product Funnel aggregation
+2026-03-14 14:32:26,957 - GOLD_PRODUCT_FUNNEL - INFO - Successfully wrote product funnel metrics to /Users/alptugkoca/Desktop/event-driven-ecommerce-lakehouse/data/gold/product_funnel
+2026-03-14 14:32:27,274 - py4j.clientserver - INFO - Closing down clientserver connection

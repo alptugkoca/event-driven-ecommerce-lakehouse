@@ -1,0 +1,4 @@
+product_id,product_name,category,price,currency,is_active,created_at
+p001,Wireless Mouse,Electronics,25.99,EUR,true,2026-01-01 09:00:00
+p002,Mechanical Keyboard,Electronics,89.99,EUR,true,2026-01-01 09:05:00
+p003,Office Chair,Furniture,199.99,EUR,false,2026-01-01 09:10:00

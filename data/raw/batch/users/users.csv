@@ -1,0 +1,6 @@
+user_id,email,country,signup_timestamp,is_active,created_at
+u001,john.doe@gmail.com,US,2024-01-01 10:15:00,true,2024-01-01 10:15:00
+u002,jane.smith@gmail.com,DE,2024-01-03 08:20:00,true,2024-01-03 08:20:00
+u003,ali.kaya@gmail.com,TR,2024-01-05 14:45:00,false,2024-01-05 14:45:00
+u004,maria.rossi@gmail.com,IT,2024-01-07 19:10:00,true,2024-01-07 19:10:00
+

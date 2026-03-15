@@ -1,0 +1,3 @@
+order_id,user_id,product_id,order_timestamp,status,total_amount,currency,created_at
+o1,u1,p001,2025-01-01 10:00:00,COMPLETED,120.50,EUR,2025-01-01 10:00:00
+o2,u2,p002,2025-01-02 11:30:00,PENDING,89.99,EUR,2025-01-02 11:30:00

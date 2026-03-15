@@ -1,0 +1,13 @@
+pipeline:
+
+  bronze_events_path: data/raw/events
+  bronze_delta_path: data/bronze/events
+
+  gold_product_funnel_path: data/gold/product_funnel
+  gold_user_journey_path: data/gold/user_journey
+
+spark:
+
+  app_name: ecommerce_lakehouse
+  shuffle_partitions: 8
+  
